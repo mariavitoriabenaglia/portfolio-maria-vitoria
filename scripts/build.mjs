@@ -83,7 +83,14 @@ for (const tag of html.matchAll(/<a\b[^>]*target="_blank"[^>]*>/g)) {
 
 const output = path.join(root, "dist");
 await mkdir(output, { recursive: true });
-for (const file of ["index.html", "style.css", "script.js", "favicon.svg"]) {
+for (const file of [
+  "index.html",
+  "style.css",
+  "script.js",
+  "favicon.svg",
+  "robots.txt",
+  "sitemap.xml",
+]) {
   await copyFile(path.join(root, file), path.join(output, file));
 }
 for (const directory of ["images", "fonts", "components"]) {

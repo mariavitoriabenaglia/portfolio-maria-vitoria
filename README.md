@@ -1,6 +1,6 @@
-# Portfólio — Maria Vitoria Benaglia
+# MVB Studio — Maria Vitoria Benaglia
 
-Portfólio de uma empreendedora e profissional independente que oferece acompanhamento personalizado para pessoas e pequenos negócios e desenvolvimento de sites por projeto.
+Portfólio da MVB Studio, por Maria Vitoria Benaglia, empreendedora e profissional independente que oferece acompanhamento personalizado para pessoas e pequenos negócios e desenvolvimento de sites por projeto.
 
 ## Tecnologia e estrutura
 
@@ -14,6 +14,7 @@ O site mantém HTML5 e CSS3, com JavaScript puro para melhoria progressiva da na
 - `fonts/`: DM Sans variável e Playfair Display itálica hospedadas localmente, com suas licenças OFL. Os arquivos da fonte anterior foram preservados.
 - `scripts/build.mjs`: validação e geração do site estático em `dist/`.
 - `data/web-offers.json`: escopos compartilhados e valores das ofertas por mercado.
+- `robots.txt` e `sitemap.xml`: descoberta e rastreamento da URL principal.
 - `vercel.json`: build e diretório de publicação na Vercel.
 
 ## Executar o build
@@ -122,6 +123,20 @@ Foram preservados os 40 links existentes, os dados dos quatro projetos e todos o
 O botão usa o verde da marca, foco visível e rótulo acessível. Mostra “Vamos conversar” no desktop e apenas o símbolo no mobile. Não envia mensagens automaticamente.
 
 Verificação nas dez larguras indicadas acima: ausência de rolagem horizontal, menu por teclado, detalhes expansíveis, timeline responsiva, carregamento do símbolo e botão fixo sem sobrepor o link de retorno ao topo. Auditoria axe-core sem violações nas regras verificadas em 390 e 1440 px. Build e validação do HTML concluídos com sucesso.
+
+## Marca e SEO básico — 07/12/2026
+
+- MVB Studio no cabeçalho, rodapé, favicon e metadados; Maria Vitoria Benaglia continua identificada na apresentação e no Sobre.
+- Título e descrição coerentes com os serviços existentes, sem acrescentar qualificações, clientes ou resultados.
+- Open Graph e Twitter Card com nome da marca, descrição e fotografia real da profissional.
+- Dados estruturados `WebSite`, `Organization` e `Person`, relacionando a MVB Studio a Maria Vitoria e separando o Instagram da marca dos perfis pessoais.
+- URL canônica HTTPS preservada em `https://portifoliomariavitoriabenaglia.vercel.app/`, inclusive nas publicações alternativas.
+- `robots.txt` permite rastreamento e informa o sitemap; `sitemap.xml` lista somente a página canônica, pois as seções são âncoras da mesma página.
+- Os dois arquivos de indexação são incluídos no build. O conteúdo principal continua disponível no HTML, sem depender de JavaScript.
+
+Build e validação HTML aprovados. Revisão nas larguras 320, 390, 768, 1060, 1440 e 1920 px: sem rolagem horizontal; os 41 links e o conteúdo das seções Serviços, Como funciona, Projetos e Contato foram preservados. JSON-LD, consistência dos metadados, imagem de compartilhamento, robots e sitemap verificados. Auditoria axe-core sem violações automatizadas nas regras WCAG 2 A/AA e 2.1 A/AA em 390 e 1440 px. Foi removido um atributo ARIA redundante da imagem decorativa do WhatsApp, mantendo o rótulo acessível do link.
+
+Referências: [nome do site](https://developers.google.com/search/docs/appearance/site-names), [sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) e [URL canônica](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls), na documentação do Google Search Central. Nenhum envio ao Search Console foi realizado nesta etapa; a configuração técnica não confirma indexação nem posição nas buscas.
 
 ## Publicação
 

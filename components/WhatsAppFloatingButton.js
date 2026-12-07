@@ -29,7 +29,6 @@
       image.alt = "";
       image.width = 28;
       image.height = 28;
-      image.setAttribute("aria-hidden", "true");
 
       const label = document.createElement("span");
       label.className = "whatsapp-floating-label";
